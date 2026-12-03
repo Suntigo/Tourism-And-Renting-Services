@@ -4,7 +4,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="Style.css">
+    <style>
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            perspective: 1000px;
+            background:linear-gradient(to right bottom, cornflowerblue,darkblue) ;
+            
+        }
+        nav{
+            width: 100%;
+             position: sticky;
+            top: 0px;
+            z-index: 20;
+          
+        }
+
+      
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: ghostwhite;
+            padding: 25px;
+            background: url(newmount2-copy.jpg);
+           
+          
+           
+        }
+        .navbar-logo img{
+            width: 50px;
+            height: 50px;
+        }
+
+        .navbar-links a{
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+            font-size: 22px;
+        }
+        .navbar-links a:hover{
+            color: orangered;
+        }
+
+        .navbar-button button{
+            padding: 5px;
+            font-size: 22px;
+            background-color:transparent;
+        }
+
+        .navbar-button button:hover{
+            color: orangered;
+        }
+
+        .home-heading{
+
+        }
+        .home-paragraph{
+            font-size: 22px;
+        }
+
+
+        .button-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+           
+        }
+
+        .button-container-button1{
+            width: 250px;
+            height: 60px;
+            background: linear-gradient(to left,darkblue,blue);
+            border: none;
+            border-radius: 50px;
+            font-size: 22px;
+        }
+
+          .button-container-button2{
+            width: 250px;
+            height: 60px;
+            background: linear-gradient(to left,darkblue,blue);
+            border: none;
+            border-radius: 50px;
+            font-size: 22px;
+    
+        }
+      
+
+        .why{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 40px;
+            transform-style: preserve-3d;
+        }
+        .why-paragraph{
+            font-size: 26px;
+        }
+
+        .div1{
+            width: 450px;
+            height: 150px;
+            border: 5px solid brown;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(beach1.jpg);
+            background-size: 460px 160px;
+            font-size: 22px;
+            padding: 10px;
+        }
+        .div1:hover{
+            transform: translateZ(40px);
+        }
+
+        .div2{
+            width: 450px;
+            height: 150px;
+            border: 5px solid brown;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image:url(Travel1.jpg),url(Transportation2.jpg),url(Transport3.jpg) ;
+            background-size:150px 150px , 150px 150px, 150px 150px ;
+            background-repeat: no-repeat;
+        }
+        .div2:hover{
+            transform: translateZ(40px);
+        }
+
+        .div3{
+            width: 450px;
+            height: 150px;
+            border: 5px solid brown;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(CusSer2.jpg);
+            background-size: 450px 150px;
+            font-size: 22px;
+            padding: 10px;
+            color: black;
+        }
+        .div3:hover{
+            transform: translateZ(40px);
+        }
+
+        .div4{
+            width: 450px;
+            height: 150px;
+            border: 5px solid brown;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .div4:hover{
+            transform: translateZ(40px);
+        }
+
+        .div5{
+            width: 450px;
+            height: 150px;
+            border: 5px solid brown;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .div5:hover{
+            transform: translateZ(200px);
+        }
+
+
+    </style>
 </head>
 <body>
     <nav>
@@ -34,45 +216,87 @@
 
     <div class="why">
       <p class="why-paragraph">Why Choose Us?</p>
+      <div class="why-container">
       <div class="div1">
-         1. Carefully Selected Destinations,
-         <br>
-          We handpick beautiful destinations that offer unique experiences,
+
+            <div class="div1image">
+                <img src="beach1.jpg" alt="">
+            </div>
+            
+        <div class="div1text">
+            1. Carefully Selected Destinations,
+            <br>
+            We handpick beautiful destinations that offer unique experiences,
           <br>
-        breathtaking views and unforgettable memories.
+          breathtaking views and unforgettable memories.
+        </div>
+        
       </div>
       <div class="div2">
-     2. Affordable Travel Packages
+          <div class="div2image">
+              <img src="Travel1.jpg" alt="" >
+              <img src="Transportation2.jpg" alt="">
+<img src="Transport3.jpg" alt="">
+</div>
+
+<div class="div2text">
+    2. Affordable Travel Packages
      <br>
-Explore the world without breaking the bank.
-<br>
+     Explore the world without breaking the bank.
+     <br>
  We offer flexible packages designed to suit different budgets.
-      </div>
+</div>
+
+</div>
       <div class="div3">
-  3. Exceptional Customer Support
-      <br>
-From planning your trip to reaching your destination,
-      <br>
-our team is always ready to assist you.
-      </div>
-      <div class="div4">
-4. Safe and Comfortable Travel
-<br>
-Your comfort and safety are our priorities. We work to ensure
-<br>
- every journey is smooth, secure and stress-free.
-      </div>
+        <div class="div3image">
+            <img src="CusSer2.jpg" alt="">
+        </div>
+        
+        <div class="div3text">
+            3. Exceptional Customer Support
+            <br>
+            From planning your trip to reaching your destination,
+            <br>
+            our team is always ready to assist you.
+        </div>
+        
+    </div>
+    <div class="div4">
+        <div class="div4image">
+            <img src="comfort.jpg" alt="">
+        </div>
 
-      <div class="div5">
-5. Unique Travel Experiences
-<br>
-Whether you love adventure, relaxation or cultural exploration,
-<br>
- we help you discover experiences worth remembering.
-      </div>
+        <div class="div4text">
+       4. Safe and Comfortable Travel
+        <br>
+        Your comfort and safety are our priorities. We work to ensure
+        <br>
+        every journey is smooth, secure and stress-free.
+        </div>
+        
+    </div>
+    
+    <div class="div5">
+        <div class="div5image">
+            <img src="hiking.jpg" alt="">
+            <img src="yoga.jpg" alt="">
+            <img src="Cultutal.jpg" alt="">
+        </div>
+
+        <div class="div5text">
+  5. Unique Travel Experiences
+        <br>
+        Whether you love adventure, relaxation or cultural exploration,
+        <br>
+        we help you discover experiences worth remembering.
+        </div>
        
-
-
+    </div>
+    
+    
+    
+</div>
 
     </div>
 </body>
