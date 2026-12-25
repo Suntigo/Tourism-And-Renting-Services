@@ -1,0 +1,447 @@
+   body{
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            perspective: 1000px;
+            background:linear-gradient(to right bottom, cornflowerblue,darkblue) ;
+            /* background-image: linear-gradient( 111.1deg,  rgba(22,211,164,1) 4.3%, rgba(48,167,226,1) 57.2%, rgba(19,62,218,1) 87.5% ); */
+            
+        }
+        nav{
+            width:100%;
+            position: sticky;
+            top: 0px;
+            z-index: 20;
+            background-color: red;
+          
+        }
+
+      
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px;
+            /* background: url(newmount2-copy.jpg); */
+            background: url(Tourism-And-Renting-Services-Images/lake.jpg);
+            background-size: cover;
+            perspective: 300px;
+            transform-style: preserve-3d;
+            
+           
+          
+           
+        }
+        .navbar-logo img{
+            width: 50px;
+            height: 50px;
+        }
+
+        .navbar-links a{
+            text-decoration: none;
+            color: aliceblue;
+            padding: 10px;
+            font-size: 22px;
+        }
+        .navbar-links a:hover{
+            color: orangered;
+        }
+
+        .navbar-button button{
+            padding: 5px;
+            font-size: 22px;
+            background-color:transparent;
+            transition: 2s transform;
+        }
+
+        .navbar-button button:hover{
+            background-color: blue;
+        }
+
+        .navbar-button a{
+            text-decoration: none;
+            color: aliceblue;
+        }
+
+        .navbar-button a:hover{
+            color: aliceblue;
+        }
+
+        .home-heading{
+            font-size: 32px;
+        }
+        .home-paragraph{
+            font-size: 22px;
+        }
+
+
+        .button-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap:200px;
+           
+        }
+
+        .button-container-button1{
+            width: 250px;
+            height: 60px;
+            background: linear-gradient(to bottom,rgb(94, 94, 228),darkblue);
+            border: none;
+            border-radius: 50px;
+            font-size: 22px;
+            transition: 3s transform;
+        }
+
+        .button-container-button1:hover{
+            transform: translateY(-10px);
+        }
+
+          .button-container-button2{
+            width: 250px;
+            height: 60px;
+            background: linear-gradient(to bottom,rgb(94, 94, 228),darkblue);
+            border: none;
+            border-radius: 50px;
+            font-size: 22px;
+            transition: 2s transform;
+        }
+
+        .button-container-button2:hover{
+            transform: translateY(-10px);
+        }
+
+        .why{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+      
+
+        .why-container{
+            display: grid;
+            grid-template-columns: 450px 450px ;
+            gap: 80px;
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+        .why-paragraph{
+            font-size: 26px;
+        }
+
+        .div1{
+            width: fit-content;
+            height: fit-content;
+            border: 5px solid navy;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            padding: 10px;
+            flex-direction: column;
+            background: linear-gradient(to left bottom,cornflowerblue,navy);
+        }
+        .div1image img{
+            width: 250px;
+            height: 250px;
+        }
+        .div1:hover{
+            transform: translateZ(40px);
+        }
+
+        .div2{
+            width: fit-content;
+            height: fit-content;
+            border: 5px solid navy;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-size: 22px;
+            padding: 20px;
+            background: linear-gradient(to left bottom,cornflowerblue,navy);
+        }
+        .div2image{
+            display: flex;
+        }
+        .div2 img{
+            width: 150px;
+            height:250px ;
+        }
+        .div2:hover{
+            transform: translateZ(40px);
+        }
+
+        .div3{
+            width: fit-content;
+            height: fit-content;
+            border: 5px solid navy;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            padding: 10px;
+            color: black;
+            flex-direction: column;
+         background: linear-gradient(to left bottom,cornflowerblue,navy);
+        }
+        .div3image img{
+            width: 250px;
+            height: 250px;
+        }
+        .div3:hover{
+            transform: translateZ(40px);
+        }
+
+        .div4{
+            width: fit-content;
+            height: fit-content;
+            border: 5px solid navy;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 22px;
+          background: linear-gradient(to left bottom,cornflowerblue,navy);
+        }
+        .div4image img{
+            width: 250px;
+            height: 250px;
+        }
+        .div4:hover{
+            transform: translateZ(40px);
+        }
+
+        .div5{
+            width:fit-content;
+            height: fit-content;
+            border: 5px solid navy;
+            transition: 5s transform;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 22px;
+            background: linear-gradient(to left bottom,cornflowerblue,navy);
+        }
+        .div5image{
+            display: flex;
+        }
+        .div5image img{
+            
+             width: 150px;
+            height: 150px;
+        }
+        .div5:hover{
+            transform: translateZ(40px);
+        }
+
+/******************Login****************************************/
+.login-section{
+      width:350px;
+      height:350px;
+      background-image: url(Tourism-And-Renting-Services-Images/beach1.jpg);
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top:0px ;
+      
+}
+.login-section-paragraph{
+    margin-top: 10px;
+}
+
+.login-page-input{
+    margin-bottom: 30px;
+    background-color: burlywood;
+}
+
+.login-page-button {
+    background: linear-gradient(to left,rgb(54, 159, 194),skyblue);
+    width: 250px;
+    border-radius: 50px;
+}
+
+.Signup-Paragraph a{
+    color: orangered;
+    font-size: 20px;
+}
+
+
+.signup-section{
+      width:350px;
+      height:350px;
+      background-image: url(Tourism-And-Renting-Services-Images/Mountain2.jpg);
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top:0px ;
+      
+}
+
+.signup-section-paragraph{
+    margin-top: 10px;
+}
+
+.login-page-input{
+    margin-bottom: 30px;
+    background-color: burlywood;
+}
+
+.login-page-button {
+    background: linear-gradient(to left,rgb(54, 159, 194),skyblue);
+    width: 250px;
+    border-radius: 50px;
+}
+
+/*********************Contacts-Section******************************************************/
+
+.contacts-section p{
+    color: rgb(219, 65, 9);
+    font-size: 26px;
+
+}
+
+/*****************************************About-Section***************************************/
+.about-section p{
+    font-size: 26px;
+}
+
+.aboutus-paragraph{
+   color: rgb(219, 65, 9);
+}
+
+.background-div1{
+    background-image: url(Tourism-And-Renting-Services-Images/hiking.jpg);
+    background-size: 350px 150px;
+    position: absolute;
+    top: 120px;
+    left: 900px;
+    width: 350px;
+    height: 150px;
+    z-index: -5;
+}
+
+
+.background-div2{
+    background-image: url(Tourism-And-Renting-Services-Images/Mountain1.jpg);
+    background-size: 450px 150px;
+    position: absolute;
+    top: 800px;
+    left: 900px;
+    width: 350px;
+    height: 150px;
+    z-index: -5;
+}
+
+
+
+.background-div3{
+    background-image: url(Tourism-And-Renting-Services-Images/Travel1.jpg);
+    background-size: 350px 150px;
+    position: absolute;
+    top: 120px;
+    left: 40px;
+    width: 350px;
+    height: 150px;
+    z-index: -5;
+}
+
+
+.background-div4{
+    background-image: url(Tourism-And-Renting-Services-Images/Hotel.jpg);
+    background-size: 350px 150px;
+    position: absolute;
+    top: 800px;
+    left: 40px;
+    width: 350px;
+    height: 150px;
+    z-index: -5;
+}
+
+
+
+.about-section-button {
+    margin-top:30px ;
+    width: 100%;
+    height: 40px;
+    border-radius: 50px;
+    background: linear-gradient(to bottom,darkblue,blue);
+    font-size: 22px;
+    animation: pulse 5s linear infinite;
+}
+
+
+@keyframes pulse {
+
+    0%{
+        transform: scale(0.8);
+    }
+    100%{
+        transform: scale(1);
+    }
+    
+}
+
+.about-section-button a {
+    text-decoration: none;
+    color: orangered;
+}
+
+
+
+
+
+/********************************RESPONSIVE DESIGN**********************************************/
+/***HOME***/
+@media (max-width:480px){
+
+    .container{
+        width: 95%;
+        padding: 0.8rem;
+    }
+    .navbar-links a{
+        display: block;
+        padding: 1rem;
+    }
+    
+    .home-heading{
+        font-size:1.4rem;
+    }
+
+    .button-container{
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .why-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .div1 , .div2, .div3,.div4, .div5{
+        width: 80%;
+    }
+
+   .background-div1,.background-div2,.background-div3,.background-div4{
+    display: none;
+   }
+    
+
+    
+}
